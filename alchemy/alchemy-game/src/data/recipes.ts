@@ -5627,7 +5627,7 @@ export const recipes: Record<string, RecipeOutput> = {
 "bacteria+grape": "wine",
 "glass+sprout": "greenhouse",
 "flower+mountain": "edelweiss",
-"allergy+pollen": "tears",
+"allergy+pollen": "tear",
 
 "island+sprout": "grass",
 "grass+knife": "scythe",
@@ -5707,7 +5707,7 @@ export const recipes: Record<string, RecipeOutput> = {
 "monkey+stick": "human",
 
 "globe+human": "geographer",
-"human+tears": "psychologist",
+"human+tear": "psychologist",
 "axe+human": "lumberjack",
 "anvil+human": "blacksmith",
 "bouquet+human": "florist",
