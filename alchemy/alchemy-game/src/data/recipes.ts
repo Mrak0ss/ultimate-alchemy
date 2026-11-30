@@ -6130,8 +6130,6 @@ export const recipes: Record<string, RecipeOutput> = {
 "broom+human+wand": "witch",
 "plant+soil+water": "root",
 
-"footwear+horse": "horseshoe",
-
 "algae+mushroom": "lichen",
 "metal+oxygen": "rust",
 
