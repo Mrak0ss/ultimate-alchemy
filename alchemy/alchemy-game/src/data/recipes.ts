@@ -2195,7 +2195,7 @@ export const recipes: Record<string, RecipeOutput> = {
 "frilled_lizard+perdix": "pheasant",
 
 "electricity+mouse": "pikachu",
-  "electricity+pokemon"": "pikachu",
+  "electricity+pokemon": "pikachu",
 "muraena+sturgeon": "pike",
 "flamingo+jaguar": "pink_panther",
 "blood+fish": ["piranha", "shark"],
