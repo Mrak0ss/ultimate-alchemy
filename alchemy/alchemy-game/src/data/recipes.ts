@@ -1959,7 +1959,6 @@ export const recipes: Record<string, RecipeOutput> = {
 "cat+hero": "catwoman",
 "devil+dog": "cerberus",
 "bald_rat+yorkshire_terrier": "chihuahua",
-"dragon+pokemon": "dratini",
   "fire+pokemon": "charmander",
 "aye_aye+mickey_mouse": "cheburashka",
   "monkey+russia": "cheburashka",
