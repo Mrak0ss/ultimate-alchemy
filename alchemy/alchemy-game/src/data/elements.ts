@@ -29,6 +29,7 @@ export const elements: {
   { id: "dust", name: "Dust", emoji: "🌫️" },
   { id: "magma", name: "Magma", emoji: "🌋" },
 { id: "stone", name: "Stone", emoji: "🪨" },
+  { id: "rock", name: "Rock", emoji: "🪨" },
 { id: "obsidian", name: "Obsidian", emoji: "🖤" },
 { id: "origami", name: "Origami", emoji: "🧻" },
 { id: "coal", name: "Coal", emoji: "🪨" },
