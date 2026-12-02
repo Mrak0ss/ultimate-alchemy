@@ -7735,6 +7735,6 @@ export const recipes: Record<string, RecipeOutput> = {
 "pidgeotto+wind": "pidgeot",
 "pikachu+thunder": "raichu",
 "fire+wolf": "arcanine",
-"magikarp+dragon": "gyarados",
+"dragon+magikarp": "gyarados",
   "pebble+pebble": "rock",
 };
