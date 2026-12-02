@@ -6670,7 +6670,6 @@ export const recipes: Record<string, RecipeOutput> = {
 "balloon+combustion_engine": "dirigible",
 "bar+melody": "disco",
 "castle+mouse": "disneyland",
-"human+medicine": "doctor",
 "clay+woman": "doll",
 "cartoon+duck": "donald_duck",
 "house+lock": "door",
