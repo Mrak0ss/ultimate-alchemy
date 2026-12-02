@@ -4515,7 +4515,7 @@ export const recipes: Record<string, RecipeOutput> = {
 "metal+pencil": "pencil_sharpener",
 
 "rock+small": "pebble",
-"stone+small": "pebble",
+"small+stone": "pebble",
 
 "electricity+liquid": "plasma",
 "energy+liquid": "plasma",
