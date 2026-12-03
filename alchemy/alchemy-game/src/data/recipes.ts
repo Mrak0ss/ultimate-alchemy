@@ -7386,7 +7386,7 @@ export const recipes: Record<string, RecipeOutput> = {
 "animal+hand": "paw",
     "stone+wheel": "quern",
 
-"factory+book": "printing_house",
+"book+factory": "printing_house",
   "road+stone": "pavement",
   "order+work": "assembly_line",
   "cloth+glass": "cellophane",
