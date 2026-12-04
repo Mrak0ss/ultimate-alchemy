@@ -4175,10 +4175,10 @@ export const recipes: Record<string, RecipeOutput> = {
 "carbon_dioxide+metal": "fire_extinguisher",
 "carbon_dioxide+pressure": "fire_extinguisher",
 
-"fire+fireman": "fire_hose",
-"fire+firewoman": "fire_hose",
-"water+fireman": "fire_hose",
-"water+firewoman": "fire_hose",
+"fire+fireman": "hose",
+"fire+firewoman": "hose",
+"water+fireman": "hose",
+"water+firewoman": "hose",
 
 "fireman+truck": "fire_truck",
 
