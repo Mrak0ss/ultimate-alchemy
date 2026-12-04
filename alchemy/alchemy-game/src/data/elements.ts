@@ -4841,7 +4841,7 @@ export const elements: {
   { id: "lint", name: "Lint", emoji: "🧶" },
 { id: "liquid_oxygen", name: "Liquid Oxygen", emoji: "🧪" },
   { id: "magnet", name: "Magnet", emoji: "🧲" },
-{ id: "mammal", name: "Mammals", emoji: "🐾" },
+{ id: "mammal", name: "Mammal", emoji: "🐾" },
   { id: "milk_chocolate", name: "Milk Chocolate", emoji: "🍫" },
 { id: "millipede", name: "Millipede", emoji: "🐛" },
   { id: "marmot", name: "Marmot", emoji: "🐿️" },
