@@ -7257,7 +7257,7 @@ export const recipes: Record<string, RecipeOutput> = {
 
   "indigofera+tool": "indigo",
 "shrub+tropics": "indigofera",
-  "insects+mammal": "insectivora",
+  "insect+mammal": "insectivora",
   "iron+wood": "ironwood",
   "water_pipeline+water_tower": "irrigation_system",
 "flower+humus": "lint",
