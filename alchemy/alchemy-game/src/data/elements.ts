@@ -2969,7 +2969,6 @@ export const elements: {
 { id: "finland", name: "Finland", emoji: "🇫🇮" },
 { id: "fire_alarm", name: "Fire Alarm", emoji: "🚨" },
 { id: "fire_extinguisher", name: "Fire Extinguisher", emoji: "🧯" },
-{ id: "fire_hose", name: "Fire Hose", emoji: "🧑‍🚒" },
 { id: "fire_sprinkler", name: "Fire Sprinkler", emoji: "🚿" },
 { id: "fire_truck", name: "Fire Truck", emoji: "🚒" },
 { id: "fireman", name: "Fireman", emoji: "🧑‍🚒" },
