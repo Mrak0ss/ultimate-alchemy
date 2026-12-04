@@ -7737,4 +7737,9 @@ export const recipes: Record<string, RecipeOutput> = {
 "fire+wolf": "arcanine",
 "dragon+magikarp": "gyarados",
   "pebble+pebble": "rock",
+  "fire+tube": "smoking_pipe",
+"air+tube": "whistle",
+"glass+tube": "test_tube",
+"metal+tube": "pipe",
+"tube+water": "hose",
 };
