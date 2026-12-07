@@ -7742,4 +7742,5 @@ export const recipes: Record<string, RecipeOutput> = {
 "glass+tube": "test_tube",
 "metal+tube": "pipe",
 "tube+water": "hose",
+  "factory+paper": "cardboard",
 };
