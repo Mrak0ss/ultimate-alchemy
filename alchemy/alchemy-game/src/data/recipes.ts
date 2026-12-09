@@ -6067,8 +6067,8 @@ export const recipes: Record<string, RecipeOutput> = {
 "air+desert+heat": "mirage",
 "dirt+time": "dust",
 
-"air+droplet": "fog",
-"droplet+frost": "snowflake",
+"air+drop": "fog",
+"drop+frost": "snowflake",
 
 "house+king": "palace",
 
@@ -6164,7 +6164,7 @@ export const recipes: Record<string, RecipeOutput> = {
 "heat+pressure+water": "boiling",
 "butterfly+human": "fairy",
 
-"droplet+grass": "dew",
+"drop+grass": "dew",
 "fang+metal": "trap",
 "footwear+rope": "lace",
 
