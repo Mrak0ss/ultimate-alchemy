@@ -7742,7 +7742,7 @@ export const recipes: Record<string, RecipeOutput> = {
 "metal+tube": "pipe",
 "tube+water": "hose",
   "factory+paper": "cardboard",
-  "sun+thunder": "coronal_mass_ejection",
+  "thunder+sun": "coronal_mass_ejection",
 "stick+utensil": "chopsticks",
 "continent+pressure": "tectonic_shift",
 "country+minecraft": "sweden",
