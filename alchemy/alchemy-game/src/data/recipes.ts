@@ -7746,8 +7746,6 @@ export const recipes: Record<string, RecipeOutput> = {
 "stick+utensil": "chopsticks",
 "continent+pressure": "tectonic_shift",
 "country+minecraft": "sweden",
-"animal+santa": "reindeer",
-"forest+horse": "deer",
 "blue+purple": "indigo",
 "brick+nether": "nether_bricks",
 "mineral+nether": ["netherite", "quartz"],
