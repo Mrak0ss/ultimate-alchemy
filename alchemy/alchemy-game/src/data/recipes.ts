@@ -3164,7 +3164,6 @@ export const recipes: Record<string, RecipeOutput> = {
 "ice+snow": "precipitation",
 "drop+ice": "icicle",
 "king+sea": "poseidon",
-"earth+lake": "pond",
 "movement+water": "river",
 "mud+rain": "flood",
 "ocean+pressure": "deeps",
