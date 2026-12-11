@@ -10,6 +10,7 @@ export const recipes: Record<string, RecipeOutput> = {
   "earth+fire": "lava",
 "hero+sea": "aquaman",
 "knowledge+time": "wisdom",
+  "house+wall": "room",
 
   "earth+water": "swamp",
   "water+water": "sea",
