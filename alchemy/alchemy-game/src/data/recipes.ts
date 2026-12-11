@@ -7148,7 +7148,7 @@ export const recipes: Record<string, RecipeOutput> = {
 "fighter+japan": "kamikaze",
 "animal+jump": "kangaroo",
 "kimono+sport": "karate",
-"jam+first_aid_kit": "karlson",
+"first_aid_kit+jam": "karlson",
 "tomato+tomato": "ketchup",
 "tea+utensil": "kettle",
 "house+needle": "key",
