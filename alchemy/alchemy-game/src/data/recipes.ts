@@ -7753,4 +7753,5 @@ export const recipes: Record<string, RecipeOutput> = {
 "light+purple": "light_purple",
 "hell+nether_portal": "nether",
 "color+nether_portal": "purple",
+  "philosophy+spoon": "utensil",
 };
