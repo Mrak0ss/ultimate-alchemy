@@ -4535,7 +4535,6 @@ export const elements: {
 { id: "utensil", name: "Utensil", emoji: "🍴" },
   { id: "tunnel", name: "Tunnel", emoji: "🚇" },
 { id: "tv", name: "TV", emoji: "📺" },
-  { id: "tomato", name: "Tomato", emoji: "🍅" },
 { id: "tooth", name: "Tooth", emoji: "🦷" },
 { id: "toothbrush", name: "Toothbrush", emoji: "🪥" },
 { id: "torch", name: "Torch", emoji: "🔦" },
