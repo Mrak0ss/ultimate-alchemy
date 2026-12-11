@@ -7615,7 +7615,6 @@ export const recipes: Record<string, RecipeOutput> = {
 "planet+sky": "uranus",
 "country+hamburger": "usa",
 "spaceship+star_trek": "uss_enterprise",
-"electricity+broom": "vacuum_cleaner",
 
 "field+fruit": "vegetable",
 "italy+mask": "venetian_mask",
