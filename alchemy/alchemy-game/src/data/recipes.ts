@@ -2937,7 +2937,6 @@ export const recipes: Record<string, RecipeOutput> = {
 "feud+knight": "vassalage",
 "doll+needle": "voodoo",
 "echo+mountain": "yodel",
-"astronomy+calendar": "zodiac",
 
 "sailor+star": "astronaut",
 "drum+guitar": "band",
