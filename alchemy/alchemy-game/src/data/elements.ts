@@ -5399,4 +5399,5 @@ export const elements: {
 { id: "voodoo", name: "Voodoo", emoji: "🪡" },
 { id: "yodel", name: "Yodel", emoji: "🏔️" },
 { id: "zodiac", name: "Zodiac", emoji: "♈" },
+  { id: "prohibitionism", name: "Prohibitionism", emoji: "🚫" },
 ];
