@@ -7787,4 +7787,5 @@ export const recipes: Record<string, RecipeOutput> = {
 "salt+tail": "nursery_rhyme",
 "monkey+singing": "karaoke",
 "music+stone": "rock_n_roll",
+"alcohol+law_and_justice": "prohibitionism",
 };
