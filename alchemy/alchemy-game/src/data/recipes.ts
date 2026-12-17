@@ -7837,7 +7837,6 @@ export const recipes: Record<string, RecipeOutput> = {
 
 "mushroom+toad": "toadstool",
 "tree+trilobite": "bug",
-"lion+water": "sea_lion",
 "trilobite+water": "shrimp",
 "water+weasel": "otter",
 "tree+weasel": "raccoon",
