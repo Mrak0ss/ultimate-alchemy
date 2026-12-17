@@ -723,7 +723,7 @@ export const recipes: Record<string, RecipeOutput> = {
 
 "darkness+light": "day",
 
-"mass+acceleration": "force",
+"acceleration+mass": "force",
 
 "gravity+time": "fall",
 
@@ -7788,4 +7788,6 @@ export const recipes: Record<string, RecipeOutput> = {
 "monkey+singing": "karaoke",
 "music+stone": "rock_n_roll",
 "alcohol+law_and_justice": "prohibitionism",
+  "force+mass": "acceleration",
+"matter+weight": "mass",
 };
