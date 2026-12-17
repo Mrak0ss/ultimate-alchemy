@@ -5400,4 +5400,6 @@ export const elements: {
 { id: "yodel", name: "Yodel", emoji: "🏔️" },
 { id: "zodiac", name: "Zodiac", emoji: "♈" },
   { id: "prohibitionism", name: "Prohibitionism", emoji: "🚫" },
+  { id: "acceleration", name: "Acceleration", emoji: "🚀" },
+{ id: "mass", name: "Mass", emoji: "⚖️" },
 ];
