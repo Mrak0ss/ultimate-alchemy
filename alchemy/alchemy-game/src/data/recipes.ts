@@ -2976,7 +2976,7 @@ export const recipes: Record<string, RecipeOutput> = {
 "sailor+thief": "pirate",
 "shower+work": "plumber",
 "hunter+private_property": "poacher",
-"law_and_justice+gun": "police",
+"gun+law_and_justice": "police",
 "human+religion": "priest",
 "old_man+predictions": "prophet",
 "duck+voice": "quack",
