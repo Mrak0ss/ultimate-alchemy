@@ -2961,7 +2961,7 @@ export const recipes: Record<string, RecipeOutput> = {
 "burglar+computer": "hacker",
 "mountain+thinker": "hermit",
 "machine+thinker": "inventor",
-"law_and_justice+human": "judge",
+"human+law_and_justice": "judge",
 "horse+warrior": "knight",
 "mirror+smoke": "magician",
 "sailor+soldier": "marines",
