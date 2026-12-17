@@ -5402,4 +5402,6 @@ export const elements: {
   { id: "prohibitionism", name: "Prohibitionism", emoji: "🚫" },
   { id: "acceleration", name: "Acceleration", emoji: "🚀" },
 { id: "mass", name: "Mass", emoji: "⚖️" },
+  { id: "matter", name: "Matter", emoji: "⚛️" },
+{ id: "weight", name: "Weight", emoji: "⚖️" },
 ];
