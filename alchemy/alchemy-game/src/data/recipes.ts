@@ -484,7 +484,7 @@ export const recipes: Record<string, RecipeOutput> = {
 "tornado+tornado": "pressure",
 "sand+stone": "sandstone",
 "bacteria+human": "illness",
-"human+flu": "illness",
+"flu+human": "illness",
 "house+illness": "hospital",
 "car+illness": "ambulance",
 "hospital+human": "doctor",
