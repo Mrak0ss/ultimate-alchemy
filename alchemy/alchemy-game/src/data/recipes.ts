@@ -7838,5 +7838,5 @@ export const recipes: Record<string, RecipeOutput> = {
 "water+weasel": "otter",
 "tree+weasel": "raccoon",
 "thorn+wheel": "cog",
-"DNA+DNA": "virus",
+"dna+dna": "virus",
 };
