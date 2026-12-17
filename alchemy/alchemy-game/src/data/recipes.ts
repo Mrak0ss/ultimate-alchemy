@@ -483,7 +483,7 @@ export const recipes: Record<string, RecipeOutput> = {
 "bird+palm": "toucan",
 "tornado+tornado": "pressure",
 "sand+stone": "sandstone",
-"human+bacteria": "illness",
+"bacteria+human": "illness",
 "human+flu": "illness",
 "house+illness": "hospital",
 "car+illness": "ambulance",
@@ -4764,7 +4764,6 @@ export const recipes: Record<string, RecipeOutput> = {
 "star+steel": "shuriken",
 "star+sword": "shuriken",
 
-"bacteria+human": "illness",
 "human+swamp": "illness",
 
 "bank+wheat": "silo",
