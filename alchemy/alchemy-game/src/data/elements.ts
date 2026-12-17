@@ -5406,4 +5406,5 @@ export const elements: {
 { id: "weight", name: "Weight", emoji: "⚖️" },
   { id: "measuring_cup", name: "Measuring Cup", emoji: "🥛" },
   { id: "volume", name: "Volume", emoji: "🥛" },
+  { id: "desire", name: "Desire", emoji: "💘" },
 ];
