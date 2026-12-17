@@ -729,7 +729,7 @@ export const recipes: Record<string, RecipeOutput> = {
 
 "iron+magnet": "attraction",
 
-"human+desire": "willpower",
+"desire+human": "willpower",
 
 "pressure+vacuum": "flow",
 
