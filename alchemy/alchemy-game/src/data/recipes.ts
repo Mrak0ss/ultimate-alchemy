@@ -7795,4 +7795,5 @@ export const recipes: Record<string, RecipeOutput> = {
   "mass+volume": "matter",
   "liquid+measuring_cup": "volume",
   "cup+tool": "measuring_cup",
+  "dream+love": "desire",
 };
