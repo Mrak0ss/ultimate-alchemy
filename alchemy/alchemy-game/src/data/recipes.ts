@@ -563,7 +563,7 @@ export const recipes: Record<string, RecipeOutput> = {
 "fire+wood": "coal",
 "fire+worm": "ash",
 
-"lava+human": "ash",
+"human+lava": "ash",
 "lava+woman": "ash",
 
 "light+vampire": "ash",
@@ -757,7 +757,7 @@ export const recipes: Record<string, RecipeOutput> = {
 
 "galaxy+galaxy": "multiverse",
 "loop+loop": "infinity",
-"metal+coal": "steel",
+"coal+metal": "steel",
 "human+robot": "cyborg",
 
 "beaver+branch": "dam",
@@ -849,8 +849,6 @@ export const recipes: Record<string, RecipeOutput> = {
 
 "plant+sun": "flower",
 
-"flour+egg": "pasta",
-
 "fruit+water": "juice",
 "fruit+pressure": "juice",
 
@@ -934,7 +932,7 @@ export const recipes: Record<string, RecipeOutput> = {
 
 "idea+sound": "music",
 
-"iceland+fire": "volcano",
+"fire+iceland": "volcano",
 
 "japan+monster": "godzilla",
 "japan+robot": "gundam",
@@ -1369,7 +1367,6 @@ export const recipes: Record<string, RecipeOutput> = {
 "box+philosophy": "container",
 "philosophy+safe": "container",
 "philosophy+pottery": "container",
-"coal+metal": "steel",
 
 "flower+flower": "bouquet",
 "bakery+street": "221b_baker_street",
