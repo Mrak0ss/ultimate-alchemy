@@ -7790,4 +7790,9 @@ export const recipes: Record<string, RecipeOutput> = {
 "alcohol+law_and_justice": "prohibitionism",
   "force+mass": "acceleration",
 "matter+weight": "mass",
+  "energy+pressure": "force",
+"metal+pressure": "weight",
+  "mass+volume": "matter",
+  "liquid+measuring_cup": "volume",
+  "cup+tool": "measuring_cup",
 };
