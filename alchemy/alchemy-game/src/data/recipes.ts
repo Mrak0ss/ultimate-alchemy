@@ -2141,7 +2141,7 @@ export const recipes: Record<string, RecipeOutput> = {
 "internet_explorer+time": "microsoft_edge",
 "microsoft+numbers": "microsoft_excel",
 "microsoft+note": "microsoft_onenote",
-"e_mail+microsoft": "microsoft_outlook",
+"email+microsoft": "microsoft_outlook",
 "microsoft+presentation": "microsoft_powerpoint",
 "microsoft+text": "microsoft_word",
   "airport+metal": "metal_detector",
@@ -3232,7 +3232,7 @@ export const recipes: Record<string, RecipeOutput> = {
 
 "animal+priest": ["altar", "sacrifice"],
 
-"e_mail+heirloom": "scam",
+"email+heirloom": "scam",
 
 "darkness+noise": "scare",
 
@@ -4132,7 +4132,7 @@ export const recipes: Record<string, RecipeOutput> = {
 "solar_cell+sun": "electricity",
 "wind+wind_turbine": "electricity",
 
-"internet+letter": "e_mail",
+"internet+letter": "email",
 
 "house+stormtrooper": "empire",
 "castle+stormtrooper": "empire",
@@ -4418,7 +4418,7 @@ export const recipes: Record<string, RecipeOutput> = {
 
 "internet+movie": "imdb",
 
-"e_mail+house": "inbox",
+"email+house": "inbox",
 
 "facebook+image": "instagram",
 
