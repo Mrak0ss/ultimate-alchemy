@@ -2827,7 +2827,7 @@ export const recipes: Record<string, RecipeOutput> = {
 "light+tree": "shadow",
 "skin+static_charge": "shock",
 "arm+head": "shoulder",
-"human+virus": "ill",
+"human+virus": "illness",
 "corpse+decay": "skeleton",
 "resting+resting": "sleep",
 "ghost+space": "slime",
