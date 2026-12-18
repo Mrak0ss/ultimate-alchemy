@@ -5461,4 +5461,5 @@ export const elements: {
 { id: "pouch", name: "Pouch", emoji: "👝" },
 { id: "snowman", name: "Snowman", emoji: "☃️" },
 { id: "virus", name: "Virus", emoji: "🦠" },
+  { id: "policeman", name: "Policeman", emoji: "👮" },
 ];
