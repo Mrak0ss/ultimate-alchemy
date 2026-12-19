@@ -133,7 +133,6 @@ export const recipes: Record<string, RecipeOutput> = {
 "metal+tool": "sword",
 "human+sword": "warrior",
 "warrior+sword": "knight",
-"warrior+warrior": "war",
 "bow+hero": "robin_hood",
 "water+wind": "wave",
 "air+sea": "wave",
@@ -7840,4 +7839,9 @@ export const recipes: Record<string, RecipeOutput> = {
 "thorn+wheel": "cog",
 "dna+dna": "virus",
   "city+hero": "policeman",
+
+  "human+philosopher_stone": "alchemist",
+"coconut+woman": "hula_girl",
+"beer_goggles+witch": "playmate",
+"human+weapon": "warrior",
 };
