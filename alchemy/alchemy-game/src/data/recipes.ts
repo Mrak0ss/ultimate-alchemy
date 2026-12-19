@@ -7840,7 +7840,6 @@ export const recipes: Record<string, RecipeOutput> = {
 "dna+dna": "virus",
   "city+hero": "policeman",
 
-  "human+philosopher_stone": "alchemist",
 "coconut+woman": "hula_girl",
 "beer_goggles+witch": "playmate",
 "human+weapon": "warrior",
