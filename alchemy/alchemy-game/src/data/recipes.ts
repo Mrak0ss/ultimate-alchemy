@@ -11,6 +11,7 @@ export const recipes: Record<string, RecipeOutput> = {
 "hero+sea": "aquaman",
 "knowledge+time": "wisdom",
   "house+wall": "room",
+  "warrior+warrior": ["army", "war"],
 
   "earth+water": "swamp",
   "water+water": "sea",
