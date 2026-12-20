@@ -7843,4 +7843,5 @@ export const recipes: Record<string, RecipeOutput> = {
 "coconut+woman": "hula_girl",
 "beer_goggles+witch": "playmate",
 "human+weapon": "warrior",
+  "kangaroo+work": "jump",
 };
