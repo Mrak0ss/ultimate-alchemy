@@ -5865,7 +5865,7 @@ export const recipes: Record<string, RecipeOutput> = {
 "balloon+metal+rope": "airship",
 "grass+insect": "grasshopper",
 "air+metal+stick": "pipe",
-"plane+weapon": "rocket",
+"gunpowder+plane": "rocket",
 "ice+mountain+water": "iceberg",
 "air+pressure+rubber": "wheel",
 "cloth+earth": "footwear",
@@ -7842,6 +7842,5 @@ export const recipes: Record<string, RecipeOutput> = {
 
 "coconut+woman": "hula_girl",
 "beer_goggles+witch": "playmate",
-"human+weapon": "warrior",
   "kangaroo+work": "jump",
 };
