@@ -5460,4 +5460,5 @@ export const elements: {
 { id: "army", name: "Army", emoji: "🪖" },
 { id: "hula_girl", name: "Hula Girl", emoji: "💃" },
 { id: "playmate", name: "Playmate", emoji: "🐰" },
+  { id: "jump", name: "Jump", emoji: "🦘" },
 ];
