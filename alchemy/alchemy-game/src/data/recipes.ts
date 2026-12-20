@@ -6126,6 +6126,7 @@ export const recipes: Record<string, RecipeOutput> = {
 "broom+human": "janitor",
 "broom+human+wand": "witch",
 "plant+soil+water": "root",
+  "earth+tree": "root",
 
 "algae+mushroom": "lichen",
 "metal+oxygen": "rust",
