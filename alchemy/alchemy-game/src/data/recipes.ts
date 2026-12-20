@@ -3345,7 +3345,7 @@ export const recipes: Record<string, RecipeOutput> = {
 "bone+coin+wood": "abacus",
 
 "assembly_line+factory": "automated_factory",
-"axe+tree": ["wood", "wooden_fragments"],
+"axe+tree": ["firewood", "wood", "wooden_fragments"],
 
 "cow+rope": "lasso",
 "grass+house": "lawn",
@@ -6571,7 +6571,7 @@ export const recipes: Record<string, RecipeOutput> = {
 "gun+star_wars": "blaster",
 "notebook+paint": "blot",
 "bell+flower": "bluebells",
-"hatchet+skeleton": "bone",
+"axe+skeleton": "bone",
 "fire+firewood": "bonfire",
 "footwear+soldier": "boots",
 "chocolate+coconut": "bounty_chocolate_bar",
@@ -6701,7 +6701,6 @@ export const recipes: Record<string, RecipeOutput> = {
 "cinema+tool": "film_camera",
 "country+lake": "finland",
 "computer+fire": "firefox",
-"hatchet+tree": "firewood",
 "champagne+cork": "fireworks",
 "fisherman+tool": "fishing_rod",
 "flag+stick": "flagpole",
@@ -6750,7 +6749,7 @@ export const recipes: Record<string, RecipeOutput> = {
 "animal+snow": "hare",
 "gun+neptune": "harpoon",
 "tractor+wheat": "harvester",
-"steel+tree": "hatchet",
+"steel+tree": "axe",
 "balloon+gas": "helium",
 "opposite+paradise": "hell",
 "steering_wheel+yacht": "helm_boat",
@@ -6784,7 +6783,6 @@ export const recipes: Record<string, RecipeOutput> = {
   "snow+snow": "winter",
 "iron+rope": "wire",
 
-"hatchet+human": "woodcutter",
 "bird+sound": "woodpecker",
 "alphabet+alphabet": "word",
 "tank+video_game": "world_of_tanks",
