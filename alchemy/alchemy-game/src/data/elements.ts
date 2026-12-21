@@ -5461,4 +5461,12 @@ export const elements: {
 { id: "hula_girl", name: "Hula Girl", emoji: "💃" },
 { id: "playmate", name: "Playmate", emoji: "🐰" },
   { id: "jump", name: "Jump", emoji: "🦘" },
+  { id: "bebop", name: "Bebop", emoji: "🎷" },
+{ id: "blues", name: "Blues", emoji: "🎸" },
+{ id: "classical", name: "Classical", emoji: "🎻" },
+{ id: "country_music", name: "Country Music", emoji: "🤠" },
+{ id: "folk", name: "Folk", emoji: "🪕" },
+{ id: "gospel", name: "Gospel", emoji: "🎤" },
+{ id: "jazz", name: "Jazz", emoji: "🎺" },
+{ id: "rock_n_roll", name: "Rock n Roll", emoji: "🎸" },
 ];
