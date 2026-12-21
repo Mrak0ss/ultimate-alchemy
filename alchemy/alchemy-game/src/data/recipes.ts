@@ -7865,4 +7865,10 @@ export const recipes: Record<string, RecipeOutput> = {
 "folk+rock_n_roll": "rock_music",
 "instrumental+rock_music": "instrumental_rock",
 "blues+rock_music": "blues_rock",
+  "country_music+rock_music": "country_rock",
+"jazz+rock_music": "jazz_fusion",
+"doo_wop+rock_n_roll": "beat",
+"beat+rock_n_roll": "garage_rock",
+"blues_rock+garage_rock": "hard_rock",
+"bebop+blues": "hard_bop",
 };
