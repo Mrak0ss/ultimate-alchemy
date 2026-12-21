@@ -5484,4 +5484,10 @@ export const elements: {
 { id: "instrumental_rock", name: "Instrumental Rock", emoji: "🎸" },
 { id: "rock_music", name: "Rock Music", emoji: "🎸" },
 { id: "third_stream", name: "Third Stream", emoji: "🎷" },
+  { id: "beat", name: "Beat", emoji: "🥁" },
+{ id: "country_rock", name: "Country Rock", emoji: "🤠" },
+{ id: "garage_rock", name: "Garage Rock", emoji: "🎸" },
+{ id: "hard_bop", name: "Hard Bop", emoji: "🎷" },
+{ id: "hard_rock", name: "Hard Rock", emoji: "🤘" },
+{ id: "jazz_fusion", name: "Jazz Fusion", emoji: "🎹" },
 ];
