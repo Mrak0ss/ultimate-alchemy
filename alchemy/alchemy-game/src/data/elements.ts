@@ -5474,4 +5474,7 @@ export const elements: {
 { id: "r_and_b", name: "R&B", emoji: "🎤" },
 { id: "rockabilly", name: "Rockabilly", emoji: "🎸" },
 { id: "ska", name: "Ska", emoji: "🎺" },
+  { id: "folk_rock", name: "Folk Rock", emoji: "🎸" },
+  { id: "rock_music", name: "Rock", emoji: "🎸" },
+{ id: "instrumental", name: "Instrumental", emoji: "🎼" },
 ];
