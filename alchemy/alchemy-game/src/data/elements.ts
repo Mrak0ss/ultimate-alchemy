@@ -5469,4 +5469,9 @@ export const elements: {
 { id: "gospel", name: "Gospel", emoji: "🎤" },
 { id: "jazz", name: "Jazz", emoji: "🎺" },
 { id: "rock_n_roll", name: "Rock n Roll", emoji: "🎸" },
+  { id: "calypso", name: "Calypso", emoji: "🌴" },
+{ id: "latin_music", name: "Latin Music", emoji: "💃" },
+{ id: "r_and_b", name: "R&B", emoji: "🎤" },
+{ id: "rockabilly", name: "Rockabilly", emoji: "🎸" },
+{ id: "ska", name: "Ska", emoji: "🎺" },
 ];
