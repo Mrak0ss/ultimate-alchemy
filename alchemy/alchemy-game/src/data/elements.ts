@@ -5496,4 +5496,11 @@ export const elements: {
 { id: "latin_jazz", name: "Latin Jazz", emoji: "🎷" },
 { id: "reggae", name: "Reggae", emoji: "🇯🇲" },
 { id: "rocksteady", name: "Rocksteady", emoji: "🎸" },
+  { id: "ambient", name: "Ambient", emoji: "🌌" },
+{ id: "minimal_music", name: "Minimal Music", emoji: "🎹" },
+{ id: "pop", name: "Pop", emoji: "🎤" },
+{ id: "protopunk", name: "Protopunk", emoji: "🎸" },
+{ id: "punk", name: "Punk", emoji: "🤘" },
+{ id: "psychobilly", name: "Psychobilly", emoji: "💀" },
+{ id: "ska_punk", name: "Ska Punk", emoji: "🎺" },
 ];
