@@ -7843,4 +7843,12 @@ export const recipes: Record<string, RecipeOutput> = {
 "coconut+woman": "hula_girl",
 "beer_goggles+witch": "playmate",
   "kangaroo+work": "jump",
+
+  "blues+country_music": "rock_n_roll",
+"blues+jazz": "bebop",
+  "guitar+music": "blues",
+"country+music": "country_music",
+"instrument+music": "classical",
+"music+village": "folk",
+"church+music": "gospel",
 };
