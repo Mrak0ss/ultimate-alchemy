@@ -7860,4 +7860,5 @@ export const recipes: Record<string, RecipeOutput> = {
   "gospel+r_and_b": "doo_wop",
 "doo_wop+r_and_b": "soul_music",
 "r_and_b+soul_music": "funk",
+  "gospel+rock_n_roll": "southern_soul",
 };
