@@ -5480,4 +5480,5 @@ export const elements: {
   { id: "doo_wop", name: "Doo Wop", emoji: "🎤" },
 { id: "funk", name: "Funk", emoji: "🕺" },
 { id: "soul_music", name: "Soul Music", emoji: "🎶" },
+  { id: "southern_soul", name: "Southern Soul", emoji: "🎷" },
 ];
