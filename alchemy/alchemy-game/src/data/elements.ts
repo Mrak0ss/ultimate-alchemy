@@ -54,6 +54,7 @@ export const elements: {
 { id: "zombie", name: "Zombie", emoji: "🧟" },
 { id: "ectoplasm", name: "Ectoplasm", emoji: "🫧" },
 { id: "electricity", name: "Electricity", emoji: "⚡" },
+  { id: "electronic", name: "Electronic", emoji: "⚡" },
 { id: "albert_einstein", name: "Albert Einstein", emoji: "🧠" },
 { id: "toffee", name: "Toffee", emoji: "🍬" },
 { id: "sugar", name: "Sugar", emoji: "🍭" },
