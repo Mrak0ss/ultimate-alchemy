@@ -5481,6 +5481,7 @@ export const elements: {
 { id: "funk", name: "Funk", emoji: "🕺" },
 { id: "soul_music", name: "Soul Music", emoji: "🎶" },
   { id: "southern_soul", name: "Southern Soul", emoji: "🎷" },
+  { id: "northern_soul", name: "Northern Soul", emoji: "🎷" },
   { id: "blues_rock", name: "Blues Rock", emoji: "🎸" },
 { id: "instrumental_rock", name: "Instrumental Rock", emoji: "🎸" },
 { id: "rock_music", name: "Rock Music", emoji: "🎸" },
@@ -5491,4 +5492,8 @@ export const elements: {
 { id: "hard_bop", name: "Hard Bop", emoji: "🎷" },
 { id: "hard_rock", name: "Hard Rock", emoji: "🤘" },
 { id: "jazz_fusion", name: "Jazz Fusion", emoji: "🎹" },
+  { id: "dub", name: "Dub", emoji: "🎛️" },
+{ id: "latin_jazz", name: "Latin Jazz", emoji: "🎷" },
+{ id: "reggae", name: "Reggae", emoji: "🇯🇲" },
+{ id: "rocksteady", name: "Rocksteady", emoji: "🎸" },
 ];
