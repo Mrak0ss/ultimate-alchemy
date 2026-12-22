@@ -7888,4 +7888,5 @@ export const recipes: Record<string, RecipeOutput> = {
 "funk+latin_music": ["disco", "hip_hop"],
 "latin_jazz+latin_music": "salsa",
 "electronic+hip_hop": "breakbeat",
+  "blues+instrumental": "jazz",
 };
