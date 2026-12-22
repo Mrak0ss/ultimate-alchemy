@@ -5516,4 +5516,7 @@ export const elements: {
 { id: "oi", name: "Oi!", emoji: "🤘" },
 { id: "pub_rock", name: "Pub Rock", emoji: "🍺" },
 { id: "ye_ye", name: "Yé-yé", emoji: "🎶" },
+  { id: "bossa_nova", name: "Bossa Nova", emoji: "🎸" },
+{ id: "funk_rock", name: "Funk Rock", emoji: "🎸" },
+{ id: "rap_rock", name: "Rap Rock", emoji: "🎤" },
 ];
