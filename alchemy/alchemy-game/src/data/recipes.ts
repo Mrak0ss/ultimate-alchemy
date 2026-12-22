@@ -7894,4 +7894,7 @@ export const recipes: Record<string, RecipeOutput> = {
 "pop+r_and_b": "ye_ye",
 "hip_hop+r_and_b": "contemporary_r_and_b",
 "pub_rock+punk": "oi",
+  "funk+rock_music": "funk_rock",
+"hip_hop+rock_music": "rap_rock",
+"jazz+latin_jazz": "bossa_nova",
 };
