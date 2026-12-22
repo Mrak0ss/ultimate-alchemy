@@ -5503,4 +5503,12 @@ export const elements: {
 { id: "punk", name: "Punk", emoji: "🤘" },
 { id: "psychobilly", name: "Psychobilly", emoji: "💀" },
 { id: "ska_punk", name: "Ska Punk", emoji: "🎺" },
+  { id: "boogie", name: "Boogie", emoji: "🕺" },
+{ id: "breakbeat", name: "Breakbeat", emoji: "🥁" },
+{ id: "cool_jazz", name: "Cool Jazz", emoji: "🎷" },
+{ id: "disco", name: "Disco", emoji: "🪩" },
+{ id: "hip_hop", name: "Hip Hop", emoji: "🎤" },
+{ id: "pop_rock", name: "Pop Rock", emoji: "🎸" },
+{ id: "post_disco", name: "Post-Disco", emoji: "🎹" },
+{ id: "salsa", name: "Salsa", emoji: "💃" },
 ];
