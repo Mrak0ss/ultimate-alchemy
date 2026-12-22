@@ -5511,4 +5511,9 @@ export const elements: {
 { id: "pop_rock", name: "Pop Rock", emoji: "🎸" },
 { id: "post_disco", name: "Post-Disco", emoji: "🎹" },
 { id: "salsa", name: "Salsa", emoji: "💃" },
+  { id: "contemporary_r_and_b", name: "Contemporary R&B", emoji: "🎤" },
+{ id: "dancehall", name: "Dancehall", emoji: "🇯🇲" },
+{ id: "oi", name: "Oi!", emoji: "🤘" },
+{ id: "pub_rock", name: "Pub Rock", emoji: "🍺" },
+{ id: "ye_ye", name: "Yé-yé", emoji: "🎶" },
 ];
