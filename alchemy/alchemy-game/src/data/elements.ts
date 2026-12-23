@@ -5548,4 +5548,10 @@ export const elements: {
 { id: "polar_base", name: "Polar Base", emoji: "🏔️" },
 { id: "polar_night", name: "Polar Night", emoji: "🌌" },
 { id: "stilt_house", name: "Stilt House", emoji: "🏠" },
+{ id: "alpine_pasture", name: "Alpine Pasture", emoji: "🏔️" },
+{ id: "christmas", name: "Christmas", emoji: "🎄" },
+{ id: "feast", name: "Feast", emoji: "🍽️" },
+{ id: "key", name: "Key", emoji: "🔑" },
+{ id: "midnight_sun", name: "Midnight Sun", emoji: "☀️" },
+{ id: "saucepan", name: "Saucepan", emoji: "🍳" },  
 ];
