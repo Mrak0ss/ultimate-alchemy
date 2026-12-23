@@ -2809,6 +2809,7 @@ export const recipes: Record<string, RecipeOutput> = {
 "moon+wolf": "howl",
 "bacteria+invasion": "infection",
 "ocean+thunder": ["life", "primordial_soup"],
+  "heat+mineral+water": "primordial_soup",
 "footwear+horse": "horseshoe",
 "air+pump": "lung",
 "life+radiation": "mutation",
