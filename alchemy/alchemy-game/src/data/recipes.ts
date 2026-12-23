@@ -7902,4 +7902,11 @@ export const recipes: Record<string, RecipeOutput> = {
   "beach+sea": "vacation",
   "pressure+sea": "abyss",
 "abyss+dust": "marine_snow",
+  "oven+pressure": "pressure_cooker",
+"abyss+earthworm": "tube_worm",
+"beach+stone": "pebble",
+"lake+stone": "pebble",
+"ocean+stone": "pebble",
+"pressure+salt": "crystal",
+"crystal+pressure": "diamond",
 };
