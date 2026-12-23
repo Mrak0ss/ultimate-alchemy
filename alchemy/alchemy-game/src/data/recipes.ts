@@ -3029,7 +3029,7 @@ export const recipes: Record<string, RecipeOutput> = {
 "gingerbread+witch": "hansel_and_gretel",
 "dragon+knight": "hero",
 "flower+human": "hippie",
-"fish+lightbulb": "homer_simpson",
+"fish+lightbulb": "anglerfish",
 "egg+wall": "humpty_dumpty",
 "human+prairie": "indian",
 "boulder+whip": "indiana_jones",
@@ -6959,7 +6959,7 @@ export const recipes: Record<string, RecipeOutput> = {
 "formula_1+human": "schumacher",
 "biceps+cinema": "schwarzenegger",
 
-"house+sea": "seashell",
+  
 "briefcase+safe": "secret",
 "fire+sunflower": "seed",
 "car+needle": "sewing_machine",
@@ -7929,7 +7929,6 @@ export const recipes: Record<string, RecipeOutput> = {
 "polar_base+snow": "ice_core",
 "plant+winter": "holly",
 "arctic+night": "polar_night",
-"fish+light": "lanternfish",
 "fish+fries": "fish_and_chips",
 "cold+glass": "frost",
 };
