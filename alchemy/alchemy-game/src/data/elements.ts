@@ -5520,4 +5520,5 @@ export const elements: {
 { id: "funk_rock", name: "Funk Rock", emoji: "🎸" },
 { id: "rap_rock", name: "Rap Rock", emoji: "🎤" },
   { id: "vacation", name: "Vacation", emoji: "🏖️" },
+  { id: "marine_snow", name: "Marine Snow", emoji: "❄️" },
 ];
