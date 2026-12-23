@@ -338,7 +338,6 @@ export const elements: {
 { id: "cloth", name: "Cloth", emoji: "🧵" },
 
 { id: "machine", name: "Machine", emoji: "⚙️" },
-
 { id: "bandage", name: "Bandage", emoji: "🩹" },
 { id: "pillow", name: "Pillow", emoji: "🛏️" },
 { id: "cape", name: "Cape", emoji: "🦸" },
