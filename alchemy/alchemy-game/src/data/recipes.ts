@@ -7808,7 +7808,6 @@ export const recipes: Record<string, RecipeOutput> = {
 
 "fish+thunder": "eel",
 "flute+pouch": "bagpipe",
-
 "flower+water": "waterlily",
 
 "mammal+mud": "pig",
