@@ -5536,4 +5536,6 @@ export const elements: {
 { id: "heatwave", name: "Heatwave", emoji: "🥵" },
 { id: "skipping_stone", name: "Skipping Stone", emoji: "🪨" },
 { id: "weather_station", name: "Weather Station", emoji: "🌦️" },
+  { id: "well", name: "Well", emoji: "🪣" },
+{ id: "moonbow", name: "Moonbow", emoji: "🌈" },
 ];
