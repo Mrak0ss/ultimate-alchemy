@@ -7930,7 +7930,6 @@ export const recipes: Record<string, RecipeOutput> = {
 "arctic+night": "polar_night",
 "fish+fries": "fish_and_chips",
 "cold+glass": "frost",
-
   "arctic+summer": "midnight_sun",
 "house+metal": "key",
 "grass+mountain": "alpine_pasture",
@@ -7939,4 +7938,12 @@ export const recipes: Record<string, RecipeOutput> = {
 "house+key": "door",
 "insect+meat": "fly",
 "metal+pottery": ["cauldron", "saucepan"],
+
+  "insect+garden": "ladybug",
+"abyss+boat": "submarine",
+"cold+road": "black_ice",
+"frost+road": "black_ice",
+"ladder+stone": "stairs",
+"plank+plank": "ladder",
+"abyss+submarine": "bathyscaphe",
 };
