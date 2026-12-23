@@ -946,7 +946,6 @@ export const recipes: Record<string, RecipeOutput> = {
 "animal+knife": "skin",
 "cow+knife": "skin",
 
-"metal+wind": "sound",
 "sound+wire": "phone",
 
 "forest+ghost": "totoro",
@@ -7909,5 +7908,10 @@ export const recipes: Record<string, RecipeOutput> = {
 "pressure+salt": "crystal",
 "crystal+pressure": "diamond",
   "crystal+pottery": "porcelain",
-"fish+water": "soup",
+  "fish+fossil": "coelacanth",
+"beach+heat": "sunburn",
+"heat+wall": "radiator",
+"rain+road": "puddle",
+"metal+soup": "spoon",
+"metal+wind": ["sound", "weather_vane"],
 };
