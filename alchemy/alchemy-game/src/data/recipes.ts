@@ -619,7 +619,6 @@ export const recipes: Record<string, RecipeOutput> = {
 "dough+sweet": "cake",
 "container+witch": "cauldron",
 "campfire+witch": "cauldron",
-"metal+pottery": "cauldron",
 "goat+wool": "cashmere",
 "cloth+goat": "cashmere",
 "fire+wax": "candle",
@@ -7931,4 +7930,13 @@ export const recipes: Record<string, RecipeOutput> = {
 "arctic+night": "polar_night",
 "fish+fries": "fish_and_chips",
 "cold+glass": "frost",
+
+  "arctic+summer": "midnight_sun",
+"house+metal": "key",
+"grass+mountain": "alpine_pasture",
+"metal+village": "bell",
+"feast+winter": "christmas",
+"house+key": "door",
+"insect+meat": "fly",
+"metal+pottery": ["cauldron", "saucepan"],
 };
