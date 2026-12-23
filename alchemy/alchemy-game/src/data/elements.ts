@@ -5521,4 +5521,7 @@ export const elements: {
 { id: "rap_rock", name: "Rap Rock", emoji: "🎤" },
   { id: "vacation", name: "Vacation", emoji: "🏖️" },
   { id: "marine_snow", name: "Marine Snow", emoji: "❄️" },
+  { id: "pressure_cooker", name: "Pressure Cooker", emoji: "🍲" },
+{ id: "tube_worm", name: "Tube Worm", emoji: "🪱" },
+{ id: "pebble", name: "Pebble", emoji: "🪨" },
 ];
