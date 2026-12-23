@@ -7913,4 +7913,9 @@ export const recipes: Record<string, RecipeOutput> = {
 "rain+road": "puddle",
 "metal+soup": "spoon",
 "metal+wind": ["sound", "weather_vane"],
+  "heat+heat": "heatwave",
+"earth+feather": "gravity",
+"thermometer+weather_vane": "weather_station",
+"fish+marine_snow": "hatchetfish",
+"pebble+water": "skipping_stone",
 };
