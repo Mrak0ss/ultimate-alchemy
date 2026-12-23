@@ -7900,4 +7900,6 @@ export const recipes: Record<string, RecipeOutput> = {
 "hip_hop+rock_music": "rap_rock",
 "jazz+latin_jazz": "bossa_nova",
   "beach+sea": "vacation",
+  "pressure+sea": "abyss",
+"abyss+dust": "marine_snow",
 };
