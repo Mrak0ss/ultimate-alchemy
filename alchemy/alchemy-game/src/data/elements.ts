@@ -5554,4 +5554,9 @@ export const elements: {
 { id: "key", name: "Key", emoji: "🔑" },
 { id: "midnight_sun", name: "Midnight Sun", emoji: "☀️" },
 { id: "saucepan", name: "Saucepan", emoji: "🍳" },  
+  { id: "bathyscaphe", name: "Bathyscaphe", emoji: "🌊" },
+{ id: "black_ice", name: "Black Ice", emoji: "🧊" },
+{ id: "ladder", name: "Ladder", emoji: "🪜" },
+{ id: "stairs", name: "Stairs", emoji: "🪜" },
+{ id: "submarine", name: "Submarine", emoji: "🚢" },
 ];
