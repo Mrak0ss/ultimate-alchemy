@@ -5526,4 +5526,10 @@ export const elements: {
 { id: "pebble", name: "Pebble", emoji: "🪨" },
   { id: "porcelain", name: "Porcelain", emoji: "🏺" },
 { id: "soup", name: "Soup", emoji: "🍲" },
+  { id: "coelacanth", name: "Coelacanth", emoji: "🐟" },
+{ id: "puddle", name: "Puddle", emoji: "💧" },
+{ id: "radiator", name: "Radiator", emoji: "♨️" },
+{ id: "spoon", name: "Spoon", emoji: "🥄" },
+{ id: "sunburn", name: "Sunburn", emoji: "☀️" },
+{ id: "weather_vane", name: "Weather Vane", emoji: "🌬️" },
 ];
