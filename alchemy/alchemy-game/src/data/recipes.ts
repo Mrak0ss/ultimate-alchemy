@@ -7906,7 +7906,8 @@ export const recipes: Record<string, RecipeOutput> = {
 "abyss+earthworm": "tube_worm",
 "beach+stone": "pebble",
 "lake+stone": "pebble",
-"ocean+stone": "pebble",
 "pressure+salt": "crystal",
 "crystal+pressure": "diamond",
+  "crystal+pottery": "porcelain",
+"fish+water": "soup",
 };
