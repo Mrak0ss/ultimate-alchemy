@@ -5531,4 +5531,9 @@ export const elements: {
 { id: "spoon", name: "Spoon", emoji: "🥄" },
 { id: "sunburn", name: "Sunburn", emoji: "☀️" },
 { id: "weather_vane", name: "Weather Vane", emoji: "🌬️" },
+  { id: "gravity", name: "Gravity", emoji: "🌍" },
+{ id: "hatchetfish", name: "Hatchetfish", emoji: "🐟" },
+{ id: "heatwave", name: "Heatwave", emoji: "🥵" },
+{ id: "skipping_stone", name: "Skipping Stone", emoji: "🪨" },
+{ id: "weather_station", name: "Weather Station", emoji: "🌦️" },
 ];
