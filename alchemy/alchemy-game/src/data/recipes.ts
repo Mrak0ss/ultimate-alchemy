@@ -7919,7 +7919,6 @@ export const recipes: Record<string, RecipeOutput> = {
 "fish+marine_snow": "hatchetfish",
 "pebble+water": "skipping_stone",
   "bucket+wall": "well",
-"mountain+sun": "shadow",
 "shadow+sky": "night",
 "night+rainbow": "moonbow",
 };
