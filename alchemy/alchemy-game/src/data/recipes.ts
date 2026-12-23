@@ -536,6 +536,7 @@ export const recipes: Record<string, RecipeOutput> = {
 "continent+country": "australia",
 "country+kangaroo": "australia",
 "continent+continent": "planet",
+  "earth+gravity": "planet",
 "planet+woman": "venus",
 "metal+venus": "copper",
 "copper+thread": "wire",
