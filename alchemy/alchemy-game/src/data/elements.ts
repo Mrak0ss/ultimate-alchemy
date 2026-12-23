@@ -5519,4 +5519,5 @@ export const elements: {
   { id: "bossa_nova", name: "Bossa Nova", emoji: "🎸" },
 { id: "funk_rock", name: "Funk Rock", emoji: "🎸" },
 { id: "rap_rock", name: "Rap Rock", emoji: "🎤" },
+  { id: "vacation", name: "Vacation", emoji: "🏖️" },
 ];
