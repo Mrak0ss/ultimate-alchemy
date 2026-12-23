@@ -5524,4 +5524,6 @@ export const elements: {
   { id: "pressure_cooker", name: "Pressure Cooker", emoji: "🍲" },
 { id: "tube_worm", name: "Tube Worm", emoji: "🪱" },
 { id: "pebble", name: "Pebble", emoji: "🪨" },
+  { id: "porcelain", name: "Porcelain", emoji: "🏺" },
+{ id: "soup", name: "Soup", emoji: "🍲" },
 ];
