@@ -5570,4 +5570,12 @@ export const elements: {
 { id: "snowplow", name: "Snowplow", emoji: "🚜" },
 { id: "stomachache", name: "Stomachache", emoji: "🤢" },
 { id: "sweat", name: "Sweat", emoji: "💦" },
+  { id: "blue_cheese", name: "Blue Cheese", emoji: "🧀" },
+{ id: "clap", name: "Clap", emoji: "👏" },
+{ id: "crepe", name: "Crêpe", emoji: "🥞" },
+{ id: "fjord", name: "Fjord", emoji: "🏔️" },
+{ id: "fogbow", name: "Fogbow", emoji: "🌈" },
+{ id: "howl", name: "Howl", emoji: "🐺" },
+{ id: "purr", name: "Purr", emoji: "🐈" },
+{ id: "subway", name: "Subway", emoji: "🚇" },
 ];
