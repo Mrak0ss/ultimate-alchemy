@@ -5578,4 +5578,7 @@ export const elements: {
 { id: "howl", name: "Howl", emoji: "🐺" },
 { id: "purr", name: "Purr", emoji: "🐈" },
 { id: "subway", name: "Subway", emoji: "🚇" },
+  { id: "barometer", name: "Barometer", emoji: "🌡️" },
+{ id: "couscous", name: "Couscous", emoji: "🍚" },
+{ id: "hot_water_bottle", name: "Hot-Water Bottle", emoji: "🫖" },
 ];
