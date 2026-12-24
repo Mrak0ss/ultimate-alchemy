@@ -7965,7 +7965,5 @@ export const recipes: Record<string, RecipeOutput> = {
 "canyon+sea": "fjord",
 "dough+milk": "crepe",
 "fog+sun": "fogbow",
-"hand+hand": "clap",
 "night+wolf": "howl",
-"train+tunnel": "subway",
 };
