@@ -5581,4 +5581,10 @@ export const elements: {
   { id: "barometer", name: "Barometer", emoji: "🌡️" },
 { id: "couscous", name: "Couscous", emoji: "🍚" },
 { id: "hot_water_bottle", name: "Hot-Water Bottle", emoji: "🫖" },
+  { id: "black_smoker", name: "Black Smoker", emoji: "🌋" },
+{ id: "deep_sea_vent", name: "Deep-Sea Vent", emoji: "🌊" },
+{ id: "glue", name: "Glue", emoji: "🧴" },
+{ id: "paper_lantern", name: "Paper Lantern", emoji: "🏮" },
+{ id: "paintbrush", name: "Paintbrush", emoji: "🖌️" },
+{ id: "yule_log", name: "Yule Log", emoji: "🎄" },
 ];
