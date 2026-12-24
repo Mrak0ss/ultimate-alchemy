@@ -7966,4 +7966,7 @@ export const recipes: Record<string, RecipeOutput> = {
 "dough+milk": "crepe",
 "fog+sun": "fogbow",
 "night+wolf": "howl",
+  "air+thermometer": "barometer",
+"bottle+heat": "hot_water_bottle",
+"steam+wheat": "couscous",
 };
