@@ -7969,4 +7969,12 @@ export const recipes: Record<string, RecipeOutput> = {
   "air+thermometer": "barometer",
 "bottle+heat": "hot_water_bottle",
 "steam+wheat": "couscous",
+  "candle+paper": "paper_lantern",
+"abyss+volcano": "deep_sea_vent",
+"deep_sea_vent+smoke": "black_smoker",
+"dough+paper": "glue",
+"idea+sleep": "dream",
+"donkey+horse": "mule",
+"cake+christmas": "yule_log",
+"hair+wood": "paintbrush",
 };
