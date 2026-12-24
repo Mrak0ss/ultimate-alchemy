@@ -7959,4 +7959,13 @@ export const recipes: Record<string, RecipeOutput> = {
 "dough+steam": "dumpling",
 "machine+wood": "paper",
 "cat+milk": "stomachache",
+
+  "cat+hand": "purr",
+"cheese+time": "blue_cheese",
+"canyon+sea": "fjord",
+"dough+milk": "crepe",
+"fog+sun": "fogbow",
+"hand+hand": "clap",
+"night+wolf": "howl",
+"train+tunnel": "subway",
 };
