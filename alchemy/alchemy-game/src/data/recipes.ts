@@ -7938,7 +7938,6 @@ export const recipes: Record<string, RecipeOutput> = {
 "house+key": "door",
 "insect+meat": "fly",
 "metal+pottery": ["cauldron", "saucepan"],
-
   "insect+garden": "ladybug",
 "abyss+boat": "submarine",
 "cold+road": "black_ice",
@@ -7946,4 +7945,20 @@ export const recipes: Record<string, RecipeOutput> = {
 "ladder+stone": "stairs",
 "plank+plank": "ladder",
 "abyss+submarine": "bathyscaphe",
+
+  "nail+plank": "box",
+"christmas+night": "christmas_dinner",
+"arctic+bird": "auk",
+"human+summer": "sweat",
+"human+sweat": "skin",
+"dog+farmer": "sheepdog",
+"snow+tool": "shovel",
+"car+shovel": ["excavator", "snowplow"],
+"cumulonimbus+storm": "mammatus",
+"house+tool": ["factory", "diy"],
+"human+sheepdog": "shepherd",
+"grass+tool": "rake",
+"dough+steam": "dumpling",
+"machine+wood": "paper",
+"cat+milk": "stomachache",
 };
