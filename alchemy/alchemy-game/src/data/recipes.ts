@@ -7981,4 +7981,13 @@ export const recipes: Record<string, RecipeOutput> = {
 "pan+rice": "paella",
 "hole+rabbit": "burrow",
 "burrow+mountain": "marmot",
+  "cat+lightbulb": "oneshot",
+"boat+sword": "pirate",
+"horse+house": "stable",
+"flower+wind": "dandelion",
+"nail+tool": "hammer",
+"ice+plankton": "krill",
+"egg+tool": "whisk",
+"blood+love": "heart",
+"game+shadow": "hide_and_seek",
 };
