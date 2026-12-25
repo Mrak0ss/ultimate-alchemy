@@ -3351,7 +3351,6 @@ export const recipes: Record<string, RecipeOutput> = {
 "idea+water": "liquid",
 "science+water": "liquid",
 
-"flower+wind": "leaf",
 "forest+wind": "leaf",
 "tree+wind": "leaf",
 
