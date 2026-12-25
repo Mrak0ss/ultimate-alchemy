@@ -5591,4 +5591,12 @@ export const elements: {
 { id: "christmas_market", name: "Christmas Market", emoji: "🎄" },
 { id: "marmot", name: "Marmot", emoji: "🐿️" },
 { id: "paella", name: "Paella", emoji: "🥘" },
+  { id: "dandelion", name: "Dandelion", emoji: "🌼" },
+{ id: "hide_and_seek", name: "Hide and Seek", emoji: "🙈" },
+{ id: "heart", name: "Heart", emoji: "❤️" },
+{ id: "krill", name: "Krill", emoji: "🦐" },
+{ id: "oneshot", name: "Oneshot", emoji: "🎯" },
+{ id: "oneshot", name: "OneShot", emoji: "N" },
+{ id: "stable", name: "Stable", emoji: "🐎" },
+{ id: "whisk", name: "Whisk", emoji: "🥣" },
 ];
