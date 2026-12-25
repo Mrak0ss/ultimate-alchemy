@@ -5587,4 +5587,8 @@ export const elements: {
 { id: "paper_lantern", name: "Paper Lantern", emoji: "🏮" },
 { id: "paintbrush", name: "Paintbrush", emoji: "🖌️" },
 { id: "yule_log", name: "Yule Log", emoji: "🎄" },
+  { id: "burrow", name: "Burrow", emoji: "🕳️" },
+{ id: "christmas_market", name: "Christmas Market", emoji: "🎄" },
+{ id: "marmot", name: "Marmot", emoji: "🐿️" },
+{ id: "paella", name: "Paella", emoji: "🥘" },
 ];
