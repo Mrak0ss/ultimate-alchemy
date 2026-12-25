@@ -7976,4 +7976,9 @@ export const recipes: Record<string, RecipeOutput> = {
 "idea+sleep": "dream",
 "cake+christmas": "yule_log",
 "hair+wood": "paintbrush",
+  "city+christmas": "christmas_market",
+"crab+rice": "paella",
+"pan+rice": "paella",
+"hole+rabbit": "burrow",
+"burrow+mountain": "marmot",
 };
