@@ -7974,7 +7974,6 @@ export const recipes: Record<string, RecipeOutput> = {
 "deep_sea_vent+smoke": "black_smoker",
 "dough+paper": "glue",
 "idea+sleep": "dream",
-"donkey+horse": "mule",
 "cake+christmas": "yule_log",
 "hair+wood": "paintbrush",
 };
