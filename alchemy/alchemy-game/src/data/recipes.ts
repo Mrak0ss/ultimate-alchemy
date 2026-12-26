@@ -8008,6 +8008,7 @@ export const recipes: Record<string, RecipeOutput> = {
 "crab+spider": "spider_crab",
 "dough+cast_iron": "waffle",
 "dough+machine": "waffle",
+  "batter+machine": "waffle",
 "egypt+river": "nile",
 "finger+finger": "hand",
 "grass+rope": "basket",
