@@ -5599,4 +5599,9 @@ export const elements: {
 { id: "oneshot", name: "OneShot", emoji: "N" },
 { id: "stable", name: "Stable", emoji: "🐎" },
 { id: "whisk", name: "Whisk", emoji: "🥣" },
+  { id: "brain", name: "Brain", emoji: "🧠" },
+{ id: "chopsticks", name: "Chopsticks", emoji: "🥢" },
+{ id: "hairdresser", name: "Hairdresser", emoji: "💇" },
+{ id: "lemming", name: "Lemming", emoji: "🐹" },
+{ id: "sun_dog", name: "Sun Dog", emoji: "🌞" },
 ];
