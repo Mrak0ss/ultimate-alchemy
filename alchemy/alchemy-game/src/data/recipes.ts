@@ -8045,7 +8045,6 @@ export const recipes: Record<string, RecipeOutput> = {
 "crab+deep_sea_vent": "yeti_crab",
 "deer+ice": "caribou",
 "dna+ladder": "double_helix",
-"egg+sugar": "meringue",
 "finger+ink": "fingerprint",
 "fingerprint+magnifying_glass": "detective",
 "halo+twilight": "sun_pillar",
