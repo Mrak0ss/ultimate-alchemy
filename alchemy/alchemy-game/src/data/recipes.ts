@@ -8018,4 +8018,9 @@ export const recipes: Record<string, RecipeOutput> = {
 "human+tent": "camping",
 "ocean+sunset": "green_flash",
 "tangle+wool": "knitting",
+
+  "abyss+crab": "isopod",
+"egg+sugar": "meringue",
+"house+shoe": "slippers",
+"desert+silk": "silk_road",
 };
