@@ -5619,4 +5619,8 @@ export const elements: {
 { id: "spider_crab", name: "Spider Crab", emoji: "🦀" },
 { id: "tangle", name: "Tangle", emoji: "🪢" },
 { id: "waffle", name: "Waffle", emoji: "🧇" },
+  { id: "isopod", name: "Isopod", emoji: "🦐" },
+{ id: "meringue", name: "Meringue", emoji: "🍥" },
+{ id: "silk_road", name: "Silk Road", emoji: "🐪" },
+{ id: "slippers", name: "Slippers", emoji: "🥿" },
 ];
