@@ -7989,4 +7989,10 @@ export const recipes: Record<string, RecipeOutput> = {
 "egg+tool": "whisk",
 "blood+love": "heart",
 "game+shadow": "hide_and_seek",
+  "halo+sun": "sun_dog",
+"animal+laughter": "hyena",
+"head+idea": "brain",
+"bamboo+knife": "chopsticks",
+"mouse+snow": "lemming",
+"human+scissors": "hairdresser",
 };
