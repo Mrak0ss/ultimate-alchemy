@@ -5655,4 +5655,5 @@ export const elements: {
 { id: "vinaigrette", name: "Vinaigrette", emoji: "🥗" },
 { id: "weather_balloon", name: "Weather Balloon", emoji: "🎈" },
 { id: "yeti_crab", name: "Yeti Crab", emoji: "🦀" },
+  { id: "spain", name: "Spain", emoji: "🇪🇸" },
 ];
