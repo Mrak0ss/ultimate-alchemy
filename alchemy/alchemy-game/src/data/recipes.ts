@@ -2770,7 +2770,7 @@ export const recipes: Record<string, RecipeOutput> = {
 "crater+volcano": "caldera",
 "river+time": "canyon",
 "limestone+rain": ["cavern", "karst"],
-"sinkhole+religion": "cenote",
+"religion+sinkhole": "cenote",
 "meteor+planet": "crater",
 "ice+ocean": "iceberg",
 "ocean+volcano": "island",
