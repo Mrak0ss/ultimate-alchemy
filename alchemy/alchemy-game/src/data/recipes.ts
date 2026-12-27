@@ -7810,7 +7810,7 @@ export const recipes: Record<string, RecipeOutput> = {
 "mammal+panther": "lion",
 "mammal+tree": "monkey",
 
-"mammal+darkness": "panther",
+"darkness+mammal": "panther",
 "mud+thunder": "dna",
 "muskrat+pouch": "wombat",
 "paint+whale": "orca",
