@@ -8057,4 +8057,6 @@ export const recipes: Record<string, RecipeOutput> = {
 "plant+tears": "onion",
 "rice+sugar": "rice_pudding",
 "subway+tomb": "catacomb",
+  "country+cow": "spain",
+"country+paella": "spain",
 };
