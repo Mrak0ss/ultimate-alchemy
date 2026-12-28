@@ -8059,4 +8059,6 @@ export const recipes: Record<string, RecipeOutput> = {
 "subway+tomb": "catacomb",
   "country+cow": "spain",
 "country+paella": "spain",
+  "abyss+worm": "tube_worm",
+"canada+singer": "justin_bieber",
 };
