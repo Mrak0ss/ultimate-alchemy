@@ -8061,4 +8061,5 @@ export const recipes: Record<string, RecipeOutput> = {
 "country+paella": "spain",
   "abyss+worm": "tube_worm",
 "canada+singer": "justin_bieber",
+  "human+star": "lucky_star",
 };
