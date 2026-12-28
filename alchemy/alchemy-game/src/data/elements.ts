@@ -5658,4 +5658,5 @@ export const elements: {
   { id: "spain", name: "Spain", emoji: "🇪🇸" },
   { id: "justin_bieber", name: "Justin Bieber", emoji: "🎤" },
 { id: "tube_worm", name: "Tube Worm", emoji: "🪱" },
+  { id: "lucky_star", name: "Lucky Star", emoji: "⭐" },
 ];
