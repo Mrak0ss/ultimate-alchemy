@@ -5656,4 +5656,6 @@ export const elements: {
 { id: "weather_balloon", name: "Weather Balloon", emoji: "🎈" },
 { id: "yeti_crab", name: "Yeti Crab", emoji: "🦀" },
   { id: "spain", name: "Spain", emoji: "🇪🇸" },
+  { id: "justin_bieber", name: "Justin Bieber", emoji: "🎤" },
+{ id: "tube_worm", name: "Tube Worm", emoji: "🪱" },
 ];
