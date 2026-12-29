@@ -8074,4 +8074,13 @@ export const recipes: Record<string, RecipeOutput> = {
 "hard_rock+psychedelia": "heavy_metal",
 "instrumental+rock_n_roll": "surf_music",
   "feast+ring": "wedding",
+  "fire+flower": "red",
+"red+white": "pink",
+"sun+sun": "yellow",
+"fire+sunset": "orange",
+"earth+wood": "brown",
+"cloud+stone": "gray",
+"blue+green": "cyan",
+"pink+purple": "magenta",
+"purple+red": "violet",
 };
