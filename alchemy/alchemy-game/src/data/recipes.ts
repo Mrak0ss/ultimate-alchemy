@@ -7571,7 +7571,7 @@ export const recipes: Record<string, RecipeOutput> = {
 "baby+cart": "stroller",
 "baby+car": "stroller",
   "baby+blue": "boy",
-  "baby+pink": "boy",
+  "baby+pink": "girl",
 
 "movie+text": "subtitles",
   "castle+india": "taj_mahal",
