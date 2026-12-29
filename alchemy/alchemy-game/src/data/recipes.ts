@@ -8074,4 +8074,5 @@ export const recipes: Record<string, RecipeOutput> = {
 "garage_rock+pop_rock": "power_pop",
 "hard_rock+psychedelia": "heavy_metal",
 "instrumental+rock_n_roll": "surf_music",
+  "feast+ring": "wedding",
 };
