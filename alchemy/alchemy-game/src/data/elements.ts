@@ -5671,4 +5671,5 @@ export const elements: {
 { id: "smooth_jazz", name: "Smooth Jazz", emoji: "🎷" },
 { id: "soft_rock", name: "Soft Rock", emoji: "🎸" },
 { id: "surf_music", name: "Surf Music", emoji: "🏄" },
+  { id: "wedding", name: "Wedding", emoji: "💍" },
 ];
