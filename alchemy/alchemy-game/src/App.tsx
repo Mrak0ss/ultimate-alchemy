@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { DndContext, useDraggable, useDroppable } from "@dnd-kit/core";
 import type { DragEndEvent } from "@dnd-kit/core";
 import { elements as baseElements } from "./data/elements";
@@ -10,6 +10,35 @@ import type { RecipeOutput } from "./data/recipes";
 
 const BASE_ELEMENT_IDS: ElementId[] = ["fire", "water", "earth", "air"];
 const MIN_RECIPE_INPUTS = 2;
+
+const HINT_COOLDOWN_MS = 15 * 60 * 1000;
+const HINT_STORAGE_KEY = "alchemy_hint_last_used_v1";
+
+const GENERIC_HINTS = [
+  "Try experimenting with combinations you have not tested before.",
+  "Think about how two different things might interact in the real world.",
+  "Try combining ideas from very different categories.",
+  "An element can have more than one surprising use.",
+  "Consider whether changing the order or context of an experiment gives you a new idea.",
+  "Try exploring familiar concepts from an unusual angle.",
+  "Some discoveries come from combining something natural with something made by people.",
+  "Think about what could happen when two materials meet.",
+  "Try pairing something large or powerful with something small or delicate.",
+  "Look for connections between everyday objects and the natural world.",
+  "A useful experiment can be based on a shared property, not just a shared purpose.",
+  "When stuck, take a break and return with a completely different combination in mind."
+];
+
+function readLastHintTime(): number {
+  try {
+    const stored = window.localStorage.getItem(HINT_STORAGE_KEY);
+    if (!stored) return 0;
+    const timestamp = Number(stored);
+    return Number.isFinite(timestamp) && timestamp > 0 ? timestamp : 0;
+  } catch {
+    return 0;
+  }
+}
 
 const KNOWN_ELEMENT_IDS = new Set<string>(baseElements.map((e) => e.id));
 
@@ -153,6 +182,54 @@ export default function App() {
 
   const [labName, setLabName] = useState("");
   const [labEmoji, setLabEmoji] = useState("");
+
+  const [lastHintAt, setLastHintAt] = useState<number>(readLastHintTime);
+  const [currentTime, setCurrentTime] = useState(() => Date.now());
+  const [hintMessage, setHintMessage] = useState("");
+
+  useEffect(() => {
+    const intervalId = window.setInterval(() => {
+      setCurrentTime(Date.now());
+    }, 1000);
+
+    return () => window.clearInterval(intervalId);
+  }, []);
+
+  const cooldownRemaining = Math.max(
+    0,
+    HINT_COOLDOWN_MS - (currentTime - lastHintAt)
+  );
+  const hintAvailable = cooldownRemaining === 0;
+
+  function handleGetHint() {
+    const now = Date.now();
+    const remaining = HINT_COOLDOWN_MS - (now - lastHintAt);
+
+    if (remaining > 0) return;
+
+    const availableHints = GENERIC_HINTS.filter(
+      (hint) => hint !== hintMessage
+    );
+    const pool = availableHints.length > 0 ? availableHints : GENERIC_HINTS;
+    const nextHint = pool[Math.floor(Math.random() * pool.length)];
+
+    try {
+      window.localStorage.setItem(HINT_STORAGE_KEY, String(now));
+    } catch {
+      // The hint still works for this session if browser storage is unavailable.
+    }
+
+    setLastHintAt(now);
+    setCurrentTime(now);
+    setHintMessage(nextHint);
+  }
+
+  function formatCooldown(milliseconds: number): string {
+    const totalSeconds = Math.ceil(milliseconds / 1000);
+    const minutes = Math.floor(totalSeconds / 60);
+    const seconds = totalSeconds % 60;
+    return `${String(minutes).padStart(2, "0")}:${String(seconds).padStart(2, "0")}`;
+  }
 
   const allElements = [...baseElements, ...customElements];
   const totalElementCount = new Set(allElements.map((element) => element.id)).size;
@@ -386,7 +463,7 @@ export default function App() {
         {result || "Drag elements into workspace, then combine them"}
       </div>
 
-      <div style={{ display: "flex", gap: "10px", marginTop: "12px" }}>
+      <div style={{ display: "flex", gap: "10px", marginTop: "12px", flexWrap: "wrap" }}>
         <button
           onClick={handleSave}
           style={{
@@ -400,7 +477,40 @@ export default function App() {
         >
           Save
         </button>
+        <button
+          onClick={handleGetHint}
+          disabled={!hintAvailable}
+          style={{
+            background: hintAvailable ? "#7c3aed" : "#374151",
+            color: "white",
+            border: "none",
+            borderRadius: "8px",
+            padding: "8px 16px",
+            cursor: hintAvailable ? "pointer" : "not-allowed",
+            opacity: hintAvailable ? 1 : 0.75,
+          }}
+        >
+          {hintAvailable ? "Get a hint" : `Hint available in ${formatCooldown(cooldownRemaining)}`}
+        </button>
       </div>
+
+      {hintMessage && (
+        <div
+          role="status"
+          aria-live="polite"
+          style={{
+            marginTop: "12px",
+            padding: "12px 14px",
+            background: "#1e1b4b",
+            border: "1px solid #6d28d9",
+            borderRadius: "8px",
+            color: "#e9d5ff",
+            maxWidth: "680px",
+          }}
+        >
+          <strong>Hint:</strong> {hintMessage}
+        </div>
+      )}
 
       <DndContext onDragEnd={handleDragEnd}>
         {/* INVENTORY */}
