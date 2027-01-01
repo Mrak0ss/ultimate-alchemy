@@ -8083,4 +8083,6 @@ export const recipes: Record<string, RecipeOutput> = {
 "blue+green": "cyan",
 "pink+purple": "magenta",
 "purple+red": "violet",
+  "magic+well": "wishing_well",
+"road+zebra": "crosswalk",
 };
