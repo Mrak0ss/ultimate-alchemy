@@ -3787,14 +3787,14 @@ export const recipes: Record<string, RecipeOutput> = {
 "pencil+robot": "bender",
 
 "brain+spoon": "bent_spoon",
-  "sushi+box": "bento_box",
+  "box+sushi": "bento_box",
   "germany+skyscraper": "berlin_tv_tower",
 "clock+united_kingdom": "big_ben",
-"road+image": "billboard",
-"website+microsoft": "bing",
+"image+road": "billboard",
+"microsoft+website": "bing",
 
 "glass+horizon": "binoculars",
-  "tree+russia": "birch",
+  "russia+tree": "birch",
 
 "air+life": "bird",
 
