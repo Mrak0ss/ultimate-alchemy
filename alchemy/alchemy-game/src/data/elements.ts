@@ -5684,4 +5684,6 @@ export const elements: {
 { id: "red", name: "Red", emoji: "🔴" },
 { id: "violet", name: "Violet", emoji: "💜" },
 { id: "yellow", name: "Yellow", emoji: "🟡" },
+  { id: "crosswalk", name: "Crosswalk", emoji: "🚸" },
+{ id: "wishing_well", name: "Wishing Well", emoji: "🪙" },
 ];
