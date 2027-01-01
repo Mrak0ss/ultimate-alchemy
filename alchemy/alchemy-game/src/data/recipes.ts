@@ -8091,7 +8091,7 @@ export const recipes: Record<string, RecipeOutput> = {
 "dust+steam": "mud",
 "dust+wind": "sandstorm",
 "explosion+lava": "volcano",
-"fire+swamp": "will_o_wisp",
+"fire+swamp": "will_o_the_wisp",
 "life+sea": "plankton",
 "steam+swamp": "mist",
   "air+rain": "mist",
