@@ -8085,4 +8085,17 @@ export const recipes: Record<string, RecipeOutput> = {
 "purple+red": "violet",
   "magic+well": "wishing_well",
 "road+zebra": "crosswalk",
+
+  "air+dust": "sandstorm",
+"dust+dust": "dune",
+"dust+steam": "mud",
+"dust+wind": "sandstorm",
+"explosion+lava": "volcano",
+"fire+swamp": "will_o_wisp",
+"life+sea": "plankton",
+"steam+swamp": "mist",
+  "air+rain": "mist",
+"atmosphere+mist": "cloud",
+"fire+mist": "air",
+"mist+sky": "cloud",
 };
