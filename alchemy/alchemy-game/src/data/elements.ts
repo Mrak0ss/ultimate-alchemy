@@ -445,6 +445,7 @@ export const elements: {
 { id: "avian_flu", name: "Avian Flu", emoji: "🐦🤧" },
 
 { id: "baby", name: "Baby", emoji: "👶" },
+  { id: "girl", name: "Girl", emoji: "👶" },
 { id: "child", name: "Child", emoji: "🧒" },
 { id: "bacon", name: "Bacon", emoji: "🥓" },
 { id: "bar", name: "Bar", emoji: "🍺" },
